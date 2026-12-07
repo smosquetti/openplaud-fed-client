@@ -21,7 +21,7 @@ if (!ROOM) {
 }
 
 const CONNECTED = 5, AUTHFAIL = 4, CONNFAIL = 2, CONNTIMEOUT = 10, ERROR = 0;
-const conn = new Strophe.Connection('ws://xmpp.localtest.me:8080/websocket');
+const conn = new Strophe.Connection('ws://xmpp.openplaud.dev:8080/websocket');
 const timer = setTimeout(() => { console.error('connect timeout'); process.exit(1); }, 15000);
 
 conn.connect('stevanmosquetti@localhost/probe-subs', '12345678', (status) => {

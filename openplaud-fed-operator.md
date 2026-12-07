@@ -110,7 +110,7 @@ Log in with the operator's XMPP username and password. The session lives in `ses
 | Variable | Purpose |
 | --- | --- |
 | `API_BASE_URL` | Kotlin API base, no trailing slash (server-side only) |
-| `NEXT_PUBLIC_XMPP_WS_URL` | XMPP WebSocket endpoint, e.g. `ws://xmpp.localtest.me:8080/websocket` |
+| `NEXT_PUBLIC_XMPP_WS_URL` | XMPP WebSocket endpoint, e.g. `ws://xmpp.openplaud.dev:8080/websocket` |
 | `NEXT_PUBLIC_XMPP_DOMAIN` | XMPP domain for JIDs, e.g. `localhost` |
 | `NEXT_PUBLIC_XMPP_SERVICE` | MUC service host, e.g. `conference` (room JIDs are `<room>@<service>`) |
 

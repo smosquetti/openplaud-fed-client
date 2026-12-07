@@ -48,7 +48,7 @@
     return {
       apiBase: apiBase.replace(/\/+$/, ''),
       operatorGroup: data.operatorGroup || pre.operatorGroup || null,
-      xmppUrl: data.xmppUrl || pre.xmppUrl || 'ws://xmpp.localtest.me:8080/websocket',
+      xmppUrl: data.xmppUrl || pre.xmppUrl || 'ws://xmpp.openplaud.dev:8080/websocket',
       xmppDomain: data.xmppDomain || pre.xmppDomain || 'localhost',
       xmppService: data.xmppService || pre.xmppService || 'conference',
     };
