@@ -68,7 +68,7 @@ All configuration lives in `src/main/resources/application.properties`:
 | `spring.datasource.url` | `jdbc:postgresql://localhost:5432/openplaud` | PostgreSQL |
 | `spring.datasource.username` / `.password` | `admin` / `admin` | PostgreSQL |
 | `spring.data.redis.host` / `.port` | `localhost` / `6379` | Redis cache for the groups list |
-| `ejabberd.base-url` | `http://xmpp.localtest.me:8080/ws/api` | `mod_http_api` endpoint |
+| `ejabberd.base-url` | `http://xmpp.localtest.me:8080/api` | `mod_http_api` endpoint |
 | `ejabberd.host` | `localhost` | XMPP host part of JIDs |
 | `ejabberd.muc-service` | `conference` | Default MUC service |
 | `ejabberd.username` / `ejabberd.password` | `admin@localhost` / `admin` | Admin account for room management |

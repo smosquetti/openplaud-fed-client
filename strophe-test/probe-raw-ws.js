@@ -1,6 +1,6 @@
 // Raw XEP-0138 stream probe: what does ejabberd say to a bare <open>?
 const WebSocket = require('ws');
-const ws = new WebSocket('ws://xmpp.localtest.me:8080/ws/websocket');
+const ws = new WebSocket('ws://xmpp.localtest.me:8080/websocket');
 let n = 0;
 ws.on('open', () => {
   console.log(">> <open to='localhost' id='probe-raw-1'>");

@@ -9,7 +9,7 @@ globalThis.WebSocket = WebSocket;
 globalThis.DOMParser = DOMParser;
 globalThis.XMLSerializer = XMLSerializer;
 
-const WS_URL = 'ws://xmpp.localtest.me:8080/ws/websocket';
+const WS_URL = 'ws://xmpp.localtest.me:8080/websocket';
 const DOMAIN = 'localhost';
 const ROOM = '74a57aa0-a97d-41ec-be35-56f4a3b61f99_18c4c671-9ced-454b-b7ce-a5eb333b331e@conference';
 

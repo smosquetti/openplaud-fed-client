@@ -26,7 +26,7 @@ globalThis.DOMParser = DOMParser;
 globalThis.XMLSerializer = XMLSerializer;
 
 const API_BASE = 'http://localhost:8080/api/v1';
-const WS_URL = 'ws://xmpp.localtest.me:8080/ws/websocket';
+const WS_URL = 'ws://xmpp.localtest.me:8080/websocket';
 const DOMAIN = 'localhost';
 const MUC_HOST = 'conference';
 const GROUP_ID = '18c4c671-9ced-454b-b7ce-a5eb333b331e';

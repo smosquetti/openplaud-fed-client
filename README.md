@@ -45,7 +45,7 @@ Config comes from the script tag's `data-*` attributes, falling back to
 | --- | --- | --- |
 | `apiBase` | `http://localhost:8080/api/v1` | Base URL of the OpenPlaud API |
 | `operatorGroup` | *(unset → drop-down mode)* | Pre-configured support group UUID |
-| `xmppUrl` | `ws://xmpp.localtest.me:8080/ws/websocket` | ejabberd websocket endpoint |
+| `xmppUrl` | `ws://xmpp.localtest.me:8080/websocket` | ejabberd websocket endpoint |
 | `xmppDomain` | `localhost` | XMPP domain for the temp account JID |
 | `xmppService` | `conference` | MUC service (used when the room reply omits it) |
 

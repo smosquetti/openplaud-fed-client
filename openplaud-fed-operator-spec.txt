@@ -2,8 +2,8 @@ openplaud-fed-operator-spec
 
 ## Locked decisions (do NOT revisit)
 1. XMPP client = Strophe.js over native WebSocket (user decision; "try to avoid BOSH").
-   Target endpoint: ws://xmpp.localtest.me:8080/ws/websocket.
-   Fallback (only if native WS proves unusable at request time): BOSH http://xmpp.localtest.me:8080/ws/bosh (works today, zero server changes).
+   Target endpoint: ws://xmpp.localtest.me:8080/websocket.
+   Fallback (only if native WS proves unusable at request time): BOSH http://xmpp.localtest.me:8080/bosh (works today, zero server changes).
    Keep the transport configurable via env in the app so it can switch.
 2. next-ejabberd@1.0.5 evaluated and REJECTED — do not reconsider.
    1:1-centric; no clean MUC join/subscribe; room:join/leave declared but never emitted.
@@ -38,10 +38,10 @@ openplaud-fed-operator-spec
 - ADDED `/websocket: ejabberd_http_ws` to the 5280 (PORT_HTTP) request_handlers — KEPT.
 - `modules: mod_websocket` is INVALID: it is an external/contrib module; under `modules:` it crashed
   startup ("unknown ejabberd module ... use toplevel option: install_contrib_modules"). REVERTED.
-- VERIFIED: GET http://xmpp.localtest.me:8080/ws/websocket → 200 info page served by `ejabberd_http_ws`
+- VERIFIED: GET http://xmpp.localtest.me:8080/websocket → 200 info page served by `ejabberd_http_ws`
   (the WS handler ships in this ejabberd 26.9 release; no modules entry needed).
 - VERIFIED (MILESTONE): native WebSocket transport WORKS end-to-end with Strophe.js 5.0.0 —
-  ws://xmpp.localtest.me:8080/ws/websocket → SASL PLAIN → bind as stevanmosquetti@localhost/probe.
+  ws://xmpp.localtest.me:8080/websocket → SASL PLAIN → bind as stevanmosquetti@localhost/probe.
   BOSH fallback NOT needed. Re-check command:
     cd openplaud-fed-operator && NODE_PATH=/tmp/strophe-test/node_modules node /tmp/strophe-test/test-ws.js
     → expect `RESULT: CONNECTED jid=stevanmosquetti@localhost/probe`
@@ -73,7 +73,7 @@ openplaud-fed-operator-spec
   components/{Workspace, RoomCard, ChatWindow, Dock, TransferDialog, Toaster, Icon, Logo}.tsx.
 - Server-side API proxy: app/api/proxy/[...path]/route.ts (ALLOWED_ROOTS operator|operators|groups|
   chatroom); API_BASE_URL stays server-side (never leaks); env via NEXT_PUBLIC_XMPP_* (ws URL
-  ws://xmpp.localtest.me:8080/ws/websocket, domain localhost, service conference).
+  ws://xmpp.localtest.me:8080/websocket, domain localhost, service conference).
 - Dev server: `npm run dev` → http://localhost:3000 (running in background).
 
 ### Flow (as implemented)
