@@ -10,7 +10,7 @@ globalThis.WebSocket = WebSocket;
 globalThis.DOMParser = DOMParser;
 globalThis.XMLSerializer = XMLSerializer;
 
-const WS_URL = 'ws://localhost:5280/websocket';
+const WS_URL = 'ws://xmpp.localtest.me:8080/ws/websocket';
 const DOMAIN = 'localhost';
 const OP_BARE = 'stevanmosquetti@localhost';
 const CUST_BARE = 'custuuid_fresh@localhost';

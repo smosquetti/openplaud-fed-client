@@ -52,7 +52,7 @@ async function forward(req: NextRequest, segs: string[]): Promise<NextResponse> 
 
   // 204 carries no body — the Response constructor rejects one.
   if (upstream.status === 204) {
-    return new Response(null, { status: upstream.status });
+    return new NextResponse(null, { status: upstream.status });
   }
 
   const bodyText = await upstream.text();

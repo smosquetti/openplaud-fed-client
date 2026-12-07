@@ -26,7 +26,7 @@ if (!ROOM) {
 
 let got = false;
 
-const conn = new Strophe.Connection('ws://localhost:5280/websocket');
+const conn = new Strophe.Connection('ws://xmpp.localtest.me:8080/ws/websocket');
 conn.connect('secondop@localhost/verify', '12345678', (status) => {
   if (status === 5) {
     console.log('[ben] CONNECTED, waiting for MucSub event for', ROOM);
